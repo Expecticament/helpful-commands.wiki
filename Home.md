@@ -6,7 +6,7 @@
 /hc commandList
 /hc config commands [command] [state]
 ```
-Main command which allows you to view bacis information, command list, and configure mod
+Main command which allows you to view basic information, command list, and configure mod
 ### /abilities
 ```
 /abilities get
