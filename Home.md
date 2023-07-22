@@ -5,8 +5,8 @@ The documentation is based on the latest version of the mod. Note that if you ar
 ```
 /hc
 /hc info
-/hc commandList
-/hc config commands [command] [state]
+/hc commands
+/hc config
 ```
 Main command which allows you to view basic information, command list, and configure mod
 ### /abilities
