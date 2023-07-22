@@ -9,12 +9,6 @@ The documentation is based on the latest version of the mod. Note that if you ar
 /hc config
 ```
 Main command which allows you to view basic information, command list, and configure mod
-### /abilities
-```
-/abilities get
-/abilities set [ability] [value]
-```
-Configure and read your abilities (fly, invulnerability, etc.)
 ### /back
 ```
 /back
