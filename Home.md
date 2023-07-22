@@ -1,3 +1,5 @@
+The documentation is based on the latest version of the mod. Note that if you are using an older version, you may notice some minor or major inconsistencies.
+
 ## Commands
 ### /hc
 ```
