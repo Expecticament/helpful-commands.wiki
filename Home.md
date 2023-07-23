@@ -141,3 +141,13 @@ Commands have parameters (arguments) that you may need to specify for them to wo
 ***
 
 ## Configuration
+### Individual Command
+Each command has its own configurable properties that you can change. You can see examples of how to use ```/hc``` to configure the command. Note that if you don't specify the new value, the current one will be printed instead.
+- **```enabled```**: Command State
+> ```
+> /hc commands <command> toggle [bool]
+> ```
+- **```opLevel```**: OP level required to use command (0 means literally everyone can use)
+> ```
+> /hc commands <command> opLevel [int]
+> ```
