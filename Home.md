@@ -9,7 +9,7 @@ This main command allows you to view basic information and configure the mod. It
 - **```/hc commands```:** Command List. Shows command status, required OP level, and description. Also used to configure individual command
 - **```/hc config```:** Mod Configuration. View and edit config
 
-_See [Configuration](https://github.com/ThatsNotM3/HelpfulCommands/wiki/Home/#configuration) section below to learn about Mod Configuration, as well as how to configure Helpful Commands with ```/hc``` command._
+_See [Configuration](https://github.com/ThatsNotM3/HelpfulCommands/wiki#configuration) section below to learn about Mod Configuration, as well as how to configure Helpful Commands with ```/hc``` command._
 
 ***
 
