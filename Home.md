@@ -40,13 +40,26 @@ Commands have parameters (arguments) that you may need to specify for them to wo
 > ```
 > **Targets:** ```get```: self, player; ```dimension```: self, players, entities
 
-
 #### /explosion
 > Create an explosion at a given distance with a given power
 > ```
 > /explosion <distance> <power>
 > ```
 > **Targets:** no
+
+#### /extinguish
+> Extinguish target
+> ```
+> /extinguish [target]
+> ```
+> **Targets:** self, players, entities
+
+#### /feed
+> Feed and saturate target
+> ```
+> /feed [target]
+> ```
+> **Targets:** self, players
 
 ***
 
