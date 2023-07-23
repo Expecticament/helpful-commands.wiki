@@ -17,7 +17,7 @@ _See [Configuration](https://github.com/ThatsNotM3/HelpfulCommands/wiki#configur
 ### Parameters
 Commands have parameters (arguments) that you may need to specify for them to work.
 - **```<param>```:** required parameters
-- **```(param)```:** optional parameters
+- **```[param]```:** optional parameters
 ### Command List
 #### /back
 > Get or teleport to your death position
@@ -58,6 +58,27 @@ Commands have parameters (arguments) that you may need to specify for them to wo
 > Feed and saturate target
 > ```
 > /feed [target]
+> ```
+> **Targets:** self, players
+
+#### /fly
+> Toggle flying for target
+> ```
+> /fly [target]
+> ```
+> **Targets:** self, players
+
+#### /gm
+> Switch target's game mode
+> ```
+> /gm <a/c/s/sp> [target]
+> ```
+> **Targets:** self, players
+
+#### /god
+> Toggle invulnerability for target
+> ```
+> /god <state> [target]
 > ```
 > **Targets:** self, players
 
