@@ -141,6 +141,15 @@ Commands have parameters (arguments) that you may need to specify for them to wo
 ***
 
 ## Configuration
+### Mod Configuration
+- **```configOPLevel```**: OP level required to edit Mod Config, including individual command configuration
+> ```
+> /hc config configOPLevel [int]
+> ```
+- **```explosionPowerLimit```**: Power value limit for /explosion command
+> ```
+> /hc config explosionPowerLimit [int]
+> ```
 ### Individual Command
 Each command has its own configurable properties that you can change. You can see examples of how to use ```/hc``` to configure the command. Note that if you don't specify the new value, the current one will be printed instead.
 - **```enabled```**: Command State
