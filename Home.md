@@ -110,6 +110,34 @@ Commands have parameters (arguments) that you may need to specify for them to wo
 > ```
 > **Targets:** no
 
+#### /killitems
+> Kill all items lying on the ground
+> ```
+> /killitems
+> ```
+> **Targets:** no
+
+#### /lightning
+> Strike a Lightning at your cursor position with a given distance
+> ```
+> /lightning <distance>
+> ```
+> **Targets:** no
+
+#### /night
+> Set the time to Night
+> ```
+> /night
+> ```
+> **Targets:** no
+
+#### /spawn
+> Get or teleport to your or the world's spawn point
+> ```
+> /spawn <player/world> [get/tp]
+> ```
+> **Targets:** no
+
 ***
 
 ## Configuration
