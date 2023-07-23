@@ -36,9 +36,17 @@ Commands have parameters (arguments) that you may need to specify for them to wo
 #### /dimension
 > Get or switch target's dimension
 > ```
-> /dimension [get/dimension] (target)
+> /dimension <get/dimension> [target]
 > ```
 > **Targets:** ```get```: self, player; ```dimension```: self, players, entities
+
+
+#### /explosion
+> Create an explosion at a given distance with a given power
+> ```
+> /explosion <distance> <power>
+> ```
+> **Targets:** no
 
 ***
 
