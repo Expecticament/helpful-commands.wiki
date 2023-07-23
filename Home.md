@@ -24,7 +24,7 @@ Commands have parameters (arguments) that you may need to specify for them to wo
 > ```
 > /back [get/tp]
 > ```
-> **Targets:** self
+> **Targets:** no
 
 #### /day
 > Set the time to Day
@@ -81,6 +81,34 @@ Commands have parameters (arguments) that you may need to specify for them to wo
 > /god <state> [target]
 > ```
 > **Targets:** self, players
+
+#### /heal
+> Fully restores target's health
+> ```
+> /heal [target]
+> ```
+> **Targets:** self, players
+
+#### /home
+> Set, get, or teleport to your Home Position
+> ```
+> /home [get/set/tp]
+> ```
+> **Targets:** no
+
+#### /ignite
+> Set target on fire for a specified number of seconds
+> ```
+> /ignite <time> [target]
+> ```
+> **Targets:** self, players, entities
+
+#### /jump
+> Teleport to cursor position with a given distance
+> ```
+> /jump <distance>
+> ```
+> **Targets:** no
 
 ***
 
