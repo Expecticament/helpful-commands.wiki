@@ -1,87 +1,45 @@
 The documentation is based on the latest version of the mod. Note that if you are using an older version, you may notice some minor or major inconsistencies.
 
+***
+
+## `/hc`, your best friend
+This main command allows you to view basic information and configure the mod. It's also interactive, which makes things easier and faster: try hovering over some of the outputs and see for yourself.
+
+- **```/hc``` or ```/hc info```:** see basic information, get useful links and buttons
+- **```/hc commands```:** Command List. Shows command status, required OP level, and description. Also used to configure individual command
+- **```/hc config```:** Mod Configuration. View and edit config
+
+_See [Configuration](https://github.com/ThatsNotM3/HelpfulCommands/wiki/Home/#configuration) section below to learn about Mod Configuration, as well as how to configure Helpful Commands with ```/hc``` command._
+
+***
+
 ## Commands
-### /hc
-```
-/hc
-/hc info
-/hc commands
-/hc config
-```
-Main command which allows you to view basic information, command list, and configure mod
-### /back
-```
-/back
-/back get
-/back tp
-```
-Return to where you last died
-### /day
-```
-/day
-```
-Set the time to Day
-### /dimension
-```
-/dimension
-/dimension [dimension]
-```
-Read or switch your current dimension
-### /explosion
-```
-/explosion [distance] [power]
-```
-Create an explosion
-### /feed
-```
-/feed
-```
-Feeds and completely saturates you
-### /gm
-```
-/gm [gameMode]
-```
-Switch your game mode
-### /heal
-```
-/heal
-```
-Fully restores your health
-### /home
-```
-/home
-/home tp
-/home get
-/home set
-```
-Set, get, and teleport to your Home Position
-### /jump
-```
-/jump [distance]
-```
-Teleport to your cursor position with a given distance
-### /killitems
-```
-/killitems
-```
-Kill all items lying on the ground
-### /lightning
-```
-/lightning [distance]
-```
-Strike a Lightning at your cursor position
-### /night
-```
-/night
-```
-Set the time to Night
-### /spawn
-```
-/spawn player
-/spawn world
-/spawn player tp
-/spawn player get
-/spawn world tp
-/spawn world get
-```
-Get or teleport to your or world spawn point
+### Parameters
+Commands have parameters (arguments) that you may need to specify for them to work.
+- **```<param>```:** required parameters
+- **```(param)```:** optional parameters
+### Command List
+#### /back
+> Get or teleport to your death position
+> ```
+> /back [get/tp]
+> ```
+> **Targets:** self
+
+#### /day
+> Set the time to Day
+> ```
+> /day
+> ```
+> **Targets:** no
+
+#### /dimension
+> Get or switch target's dimension
+> ```
+> /dimension [get/dimension] (target)
+> ```
+> **Targets:** ```get```: self, player; ```dimension```: self, players, entities
+
+***
+
+## Configuration
